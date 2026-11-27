@@ -1,7 +1,8 @@
 # One Word for the Boss
 
-[![make.fun](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735)
-[![repo](https://img.shields.io/badge/repo-alif--wild%2Fboss--one--word-blue)](https://github.com/alif-wild/boss-one-word)
+[![make.fun · u-swift-badger-44-one-word-for-the-boss-6b48c735](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735.svg)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735?utm_source=github&utm_medium=readme&utm_campaign=u-swift-badger-44-one-word-for-the-boss-6b48c735)
+[![rank](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735/alif-wild/boss-one-word/rank.svg)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-swift-badger-44-one-word-for-the-boss-6b48c735)
+[![reward](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735/alif-wild/boss-one-word/reward.svg)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735?utm_source=github&utm_medium=readme&utm_campaign=u-swift-badger-44-one-word-for-the-boss-6b48c735)
 
 One word that describes the boss: **Meeting**. Because every boss somehow turns a five-minute question into a meeting that could have been an email. If the boss had a middle name, it would be "quick sync".
 
